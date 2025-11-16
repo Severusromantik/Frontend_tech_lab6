@@ -1,0 +1,74 @@
+body { 
+    font-family: "Times New Roman", Times, serif; 
+    margin: 0; 
+    padding: 20px;
+    background-color: #f4f4f4; 
+    color: #333;
+    text-align: center; 
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+button { 
+    padding: 10px 20px; 
+    font-size: 16px; 
+    cursor: pointer; 
+    background-color: #343a40; 
+    color: white;
+    border: none;
+    border-radius: 5px;
+    margin-bottom: 30px;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #495057; 
+}
+
+#usersContainer {
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: 30px; 
+    margin-top: 20px; 
+    justify-content: center; 
+}
+
+.user-card {
+    background-color: #343a40; 
+    color: white;
+    padding: 20px; 
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    width: 280px; 
+    box-sizing: border-box; 
+    text-align: left; 
+}
+
+.user-card h2 {
+    color: #ffffff; 
+    margin-top: 0;
+    font-size: 1.4em;
+    border-bottom: 1px solid #495057;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.user-picture { 
+    width: 100%; 
+    height: auto; 
+    border-radius: 4px; 
+    margin-bottom: 15px; 
+}
+
+.user-card p {
+    margin: 5px 0;
+}
+
+.user-card p strong {
+    color: #dee2e6; 
+    display: inline-block;
+    min-width: 80px; 
+}
